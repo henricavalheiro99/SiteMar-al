@@ -1,0 +1,246 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    flex-wrap: wrap;
+    font-family: 'Quicksand', sans-serif;
+    transition: all 0.8s;
+}
+
+:root{
+    --branco: #FFFFFF;
+    --vermelho: #7B0000;
+    --preto: #000000;
+    --dourado: #E7B555;
+    --cinza: #8c8988c4;
+}
+
+.header-tudo,
+.footer-tudo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#logo{
+    width: 120px;
+}
+
+.redirecionar{
+    width: 60px;
+    cursor: pointer;
+}
+
+.redirecionar:hover{
+    transform: scale(1.1);
+}
+
+.details{
+    background-color: rgba(0, 0, 0, 0.75);
+    height: 100%;
+    width: 100%;
+}
+
+.title{
+    font-size: 45px;
+    color: var(--dourado);
+    font-weight: bold;
+}
+
+#subtitle-banner{
+    color: var(--branco);
+    font-size: 40px;
+    margin-left: 120px;
+    padding-top: 40px;
+}
+
+#botao-banner{
+    width: 200px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: var(--branco);
+    color: var(--vermelho);
+    padding: 5px;
+    border: none;
+    box-shadow: 1px 1px 5px var(--cinza);
+    cursor: pointer;
+    font-size: 27px;
+    font-weight: bold;
+    margin-left: 120px;
+    margin-top: 40px;
+    margin-bottom: 70px;
+}
+
+#botao-banner:hover{
+    transform: scale(1.05);
+    background-color: #e2e2e2;
+}
+
+#title-banner{
+    margin-left: 120px;
+    padding-top: 70px;
+}
+
+#title-centraliza,
+#title-centraliza2,
+#title-centraliza3{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.divs-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+.title-info{
+    text-align: center;
+    color: var(--vermelho);
+    font-weight: bold;
+    font-size: 30px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.subtitle-info{
+    font-size: 30px;
+}
+
+.img-info{
+    height: 300px;
+}
+
+#deixar-cinza1,
+#section-beneficios{
+    background-color: var(--cinza);
+}
+
+#section-produtos{
+    background-color: var(--vermelho);
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+
+.div-cards,
+.div-estrelas,
+#section-beneficios{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.card-produto{
+    background-color: var(--branco);
+    width: 280px;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 1px 1px 5px var(--branco);
+    margin-right: 20px;
+    margin-left: 20px;  
+    margin-bottom: 20px;
+}
+
+.card-produto:hover{
+    transform: scale(1.02);
+    background-color: #e2e2e2;
+}
+
+
+.img-card{
+    height: 300px;
+    padding-top: 10px;
+    margin-left: 20px;
+}
+
+#regis{
+    margin-left: 35px;
+}
+
+.title-card{
+    font-weight: bold;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+}
+
+.subtitle-card{
+    font-size: 18px;
+}
+
+.estrela{
+    height: 40px;
+    padding-top: 5px;
+}
+
+.card-beneficios{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 10px;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 230px;
+    height: 130px;
+    text-align: center;
+    background-color: var(--branco);
+    border-radius: 12px;
+    box-shadow: 2px 2px 2px var(--branco),
+                -2px -2px 2px var(--branco);
+    margin-right: 20px;
+    margin-left: 20px;            
+                
+}
+
+.card-beneficios:hover,
+.card-assinatura:hover{
+    transform: scale(1.05);
+    background-color: #e2e2e2;
+}
+
+.img-card-beneficios{
+    height: 70px;
+}
+
+.title-card-beneficios{
+    color: var(--vermelho);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card-assinatura{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 8px 8px 30px var(--cinza),
+    -8px -8px 30px var(--cinza);
+    margin-bottom: 40px;
+    margin-right: 20px;
+    margin-left: 20px;              
+}
+
+.title-assinatura{
+    color: var(--dourado);
+    font-size: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+.div-title-assinatura{
+    background-color: var(--preto);
+    width: 100%;
+    border-radius: 12px 12px 0px 0px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
